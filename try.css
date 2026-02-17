@@ -1,0 +1,208 @@
+*{
+    div{
+        border: 1px solid black;
+    }
+}
+.main{
+    max-width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+}
+.top{
+    max-width: 100%;
+    height: 50%;
+    display: flex;
+        flex: 1;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        border: none;
+        border: 1px solid black;
+        border-radius: 8px;
+        .t1left{
+             border: none;
+             text-align: start;
+             padding: 30px;
+        }
+        .t2right{
+            flex: 1;
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    gap: 30px;
+    padding: 50px;
+    .b1top{
+        flex: 6;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        border: none;
+        gap: 10px;
+
+    .l1{
+        width: 150px;
+        height: 150px;
+        border-radius: 10px;
+    }
+    .l2{
+        width: 150px;
+        height: 150px;
+         border-radius: 10px;
+    
+    }
+    .l3{
+        width: 150px;
+        height: 150px;
+         border-radius: 10px;
+    }
+    .l4{
+        width: 150px;
+        height: 150px;
+         border-radius: 10px;
+    }
+    .l5{
+        width: 150px;
+        height: 150px;
+        border-radius: 10px;
+    }
+    .l6{
+        width: 150px;
+        height: 150px;
+        border-radius: 10px;
+    }
+}
+        }
+        .b2bottom{
+            flex: 6;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        border: none;
+        gap: 10px;
+        .l7{
+            width: 150px;
+            height: 50px;
+        }
+        .l8{
+            width: 150px;
+            height: 50px;
+        }
+        .l9{
+            width: 150px;
+            height: 50px;
+        }
+        .l10{
+            width: 150px;
+            height: 50px;
+        }
+        .l11{
+            width: 150px;
+            height: 50px;
+        }
+        .l12{
+            width: 150px;
+            height: 50px;
+        }
+     }
+    }
+
+.bottom{
+     max-width: 100%;
+    height: 50%;
+    display: flex;
+        flex: 1;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        border: none;
+        border: 1px solid black;
+        border-radius: 8px;
+        .r1left{
+             border: none;
+             text-align: start;
+             padding: 30px;
+             border: none;
+        }
+        .r2right{
+            flex: 1;
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    gap: 30px;
+    padding: 50px;
+    .b3top{
+       flex: 6;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        border: none;
+        gap: 10px;
+
+    .l13{
+        width: 150px;
+        height: 150px;
+        border-radius: 10px;
+    }
+    .l14{
+        width: 150px;
+        height: 150px;
+         border-radius: 10px;
+    
+    }
+    .l15{
+        width: 150px;
+        height: 150px;
+         border-radius: 10px;
+    }
+    .l16{
+        width: 150px;
+        height: 150px;
+         border-radius: 10px;
+    }
+    .l17{
+        width: 150px;
+        height: 150px;
+        border-radius: 10px;
+    }
+}
+.b4bottom{
+    flex: 6;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        border: none;
+        gap: 10px;
+        .l18{
+            width: 150px;
+            height: 50px;
+        }
+        .l19{
+            width: 150px;
+            height: 50px;
+        }
+        .l20{
+            width: 150px;
+            height: 50px;
+        }
+        .l21{
+            width: 150px;
+            height: 50px;
+        }
+        .l22{
+            width: 150px;
+            height: 50px;
+        }
+}
+}
+}
